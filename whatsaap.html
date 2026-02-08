@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhatsApp</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            /* font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; */
+        }
+        body{
+            background-color: #f0f0f0;
+        }
+        header{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+            background-color: #075E54;
+            color: white;
+            top: 0px;
+        }
+        header h1{
+            font-size: 20px;
+            /* color: rgb(46, 206, 46); */
+        }
+        header .nav_link{
+            display: flex;
+            gap: 28px;
+        }
+        header .nav_link i{
+            font-size: 20px;
+            cursor: pointer;
+        }
+        .search_box{
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 20px;
+            background-color: rgb(247, 245, 245);
+            height: 28px;
+            border: none;
+            border-radius: 27px;
+            margin: 10px 20px;
+            justify-content: center;
+        }
+        .search_box input{
+            border: none;
+            outline: none;
+            background-color: transparent;
+            width: 100%;
+            padding-left: 18px;
+
+        }
+        .search_box i{
+            color: rgb(172, 172, 172);
+            padding-left: 10px;
+        }
+       .btns{
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 10px 20px;
+        }
+        .btns button{
+            border: none;
+            outline: none;
+            background-color: transparent;
+            padding: 5px 10px;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+        .btns button:hover{
+            background-color: #075E54;
+            color: white;
+        }
+        .btns i{
+            font-size: 20px;
+            cursor: pointer;
+        }
+        .chats{
+            background-color: white;
+            margin: 10px 20px;
+            border-radius: 10px;
+            display: flex;
+            justify-content: space-between;
+            padding: 0 17px;
+        }
+        .chats .main_data{
+            display: flex;
+            gap: 28px;
+        }
+        .chats .main_data img{
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+        }
+        .chats .main_data h1{
+            font-size: 23px;
+            font-weight: 500;
+        }
+        .chats .main_datan p{
+            font-size: 15px;
+            color: rgb(175, 175, 175);
+        }
+        .chats .time p{
+            /* font-size: 22px; */
+        }
+        .main_data{
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 10px 15px;
+        }
+        .main_data img{
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+        }
+        .meta_data h1{
+            font-size: 16px;
+        }
+        .meta_data p{
+            color: rgb(172, 172, 172);
+        }
+        .time p{
+            color: rgb(172, 172, 172);
+       } 
+    </style>
+
+</head>
+<body>
+    <header> 
+        <h1>WhatsApp</h1>
+        <div class="nav_link">
+            <i class="bx bx-qr-scan"></i>
+            <i class="bx bx-camera"></i>
+            <i class="bx bx-dots-vertical-rounded"></i>
+        </div>
+    </header>
+    <div class="search_box">
+        <i class="bx bx-search"></i>
+        <input type="text" placeholder="Ask Meta AI or Search">
+    </div>
+    <div class="btns">
+        <button>All</button>
+        <button>Unread</button>
+        <button>Favorites</button>
+        <button>Groups</button>
+        <i class="bx bx-plus"></i>
+    </div>
+    <div class="chats">
+        <div class=" main_data">
+            <img src="./gopi.jpeg" alt="">
+            <div class="meta_data">
+                <h1>Quenn😎🥰</h1>
+                <p>Hello dii</p>
+            </div>
+            <div class="time">
+                <p>09:30</p>
+            </div>
+        </div>
+    </div>
+    <div class="chats">
+        <div class=" main_data">
+            <img src="./chota  bhai.jpeg" alt="">
+            <div class="meta_data">
+                <h1>Harsh</h1>
+                <p>Kya kar rahi ho didi</p>
+            </div>
+            <div class="time">
+                <p>12:40</p>
+            </div>
+        </div>
+    </div>
+    <div class="chats">
+        <div class=" main_data">
+            <img src="./poja .jpeg" alt="">
+            <div class="meta_data">
+                <h1>Pooja🥰</h1>
+                <p>How are you?</p>
+            </div>
+            <div class="time">
+                <p>02:15</p>
+            </div>
+        </div>
+    </div>
+    <div class="chats">
+        <div class=" main_data">
+            <img src="./my.jpg" alt="">
+            <div class="meta_data">
+                <h1>Haaa😎</h1>
+                <p>Photo</p>
+            </div>
+            <div class="time">
+                <p>09:45</p>
+            </div>
+        </div>
+    </div>
+    <div class="chats">
+        <div class=" main_data">
+            <img src="./bhai ji.jpeg" alt="">
+            <div class="meta_data">
+                <h1>Bhai ji</h1>
+                <p>Photo📷</p>
+            </div>
+            <div class="time">
+                <p>08:20</p>
+            </div>
+        </div>
+    </div>
+    <div class="chats">
+        <div class=" main_data">
+            <img src="./udaybhai.jpeg" alt="">
+            <div class="meta_data">
+                <h1>Uday bhai</h1>
+                <p>This msg was de...</p>
+            </div>
+            <div class="time">
+                <p>06:30</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
